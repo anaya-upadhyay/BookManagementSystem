@@ -232,11 +232,12 @@ var connectionString = "Data Source=C:\\path\\to\\your\\books.db";
 
 ### Console Window Size
 
-The UI is optimized for 120x30 character display. You can adjust this in `ConsoleUI.cs`:
+The UI is optimized for 170x48 character display (1366x768 screen resolution). You can adjust this in `ConsoleUI.cs`:
 
 ```csharp
-private const int WindowWidth = 120;
-private const int WindowHeight = 30;
+private const int WindowWidth = 170;
+private const int WindowHeight = 48;
+private const int LeftPaneWidth = 120;
 ```
 
 ## Troubleshooting
@@ -283,9 +284,12 @@ This project is provided as-is for educational and personal use.
 
 ## Author
 
-Book Management System v1.0
-Created: 2024
+Book Management System v1.0.
+Created: Nov 30, 2025.
+Anaya Upadhyay
 
-## Support
+## Support & Contact
 
-For issues or questions, please refer to the source code comments which include XML documentation for all public methods.
+If you encounter any issues or have questions, please feel free to reach out via email: [Anaya Upadhyay](mailto:upadhyay.anaya@gmail.com "Mail to Anaya Upadhyay").
+
+For additional guidance, refer to the source code comments, which include XML documentation for all public methods.
